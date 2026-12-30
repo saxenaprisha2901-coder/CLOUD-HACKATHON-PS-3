@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/coverage/
+
+# Secrets & Environment Files (NEVER commit real secrets)
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
