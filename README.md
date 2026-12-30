@@ -143,8 +143,8 @@ If all **800 students** open CampusDrive simultaneously (e.g., during a campus f
 
 ## 7. Important Links
 
-- **Live Frontend Demo:** `https://<YOUR-APP>.vercel.app`
-- **Backend `/health` Endpoint:** `https://<YOUR-API>.onrender.com/health`
+- **Live Frontend Demo:** `https://cloud-hackathon-ps-3.vercel.app`
+- **Backend `/health` Endpoint:** `https://campusdrive-api-a6rk.onrender.com/health`
 - **GitHub Repository:** `https://github.com/saxenaprisha2901-coder/CLOUD-HACKATHON-PS-3`
 - **Demo Video (2–3 min):** `<UNLISTED YOUTUBE OR GOOGLE DRIVE LINK>`
 
